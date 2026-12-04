@@ -14001,7 +14001,7 @@
 			(uuid "133d943c-59a1-48c8-9850-d22279ed85d0")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R4")
 					(unit 1)
@@ -14082,7 +14082,7 @@
 			(uuid "d1969447-2720-420a-80ff-9e4150845ca7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C14")
 					(unit 1)
@@ -14160,7 +14160,7 @@
 			(uuid "af6713c4-54db-4580-8466-47b82b8991a4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR048")
 					(unit 1)
@@ -14240,7 +14240,7 @@
 			(uuid "f911aa31-8bda-4232-b426-99e9bcc7d908")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R6")
 					(unit 1)
@@ -14318,7 +14318,7 @@
 			(uuid "7a517422-8336-4fd3-9ee4-4e05bcee316c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR036")
 					(unit 1)
@@ -14400,7 +14400,7 @@
 			(uuid "44d98011-0bc6-410a-a628-39ee36243c81")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C8")
 					(unit 1)
@@ -14480,7 +14480,7 @@
 			(uuid "47514d77-51ef-487b-bc5d-66a11cc0d8e8")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R24")
 					(unit 1)
@@ -14573,7 +14573,7 @@
 			(uuid "fc75da42-cfc0-48d5-9ac6-719df0055b4f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D13")
 					(unit 1)
@@ -14654,7 +14654,7 @@
 			(uuid "b64b7d7b-81b7-4968-bbf8-5dc8f73eae02")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C19")
 					(unit 1)
@@ -14734,7 +14734,7 @@
 			(uuid "96a23dcf-a478-450c-bf48-7fab7daec7cd")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R35")
 					(unit 1)
@@ -14813,7 +14813,7 @@
 			(uuid "ce3c6306-b69b-43cb-a232-509cd5b1a7d6")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "H1")
 					(unit 1)
@@ -14893,7 +14893,7 @@
 			(uuid "7e1f367f-a902-40e8-856a-970da151c24f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R38")
 					(unit 1)
@@ -14981,7 +14981,7 @@
 			(uuid "0a5cd537-657a-48c7-9b31-2ffd3522318d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q10")
 					(unit 1)
@@ -15061,7 +15061,7 @@
 			(uuid "7bd5d8bf-867c-4d9e-b89e-9b5bcdde0fb4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R20")
 					(unit 1)
@@ -15179,7 +15179,7 @@
 			(uuid "0c6637b6-600d-4469-b1a7-818ffdf3e8b0")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U5")
 					(unit 5)
@@ -15261,7 +15261,7 @@
 			(uuid "3a59197c-47a8-48fc-8e16-e3ec5a9eac21")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C16")
 					(unit 1)
@@ -15342,7 +15342,7 @@
 			(uuid "51c20633-4816-49d4-b981-2466803eb380")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R26")
 					(unit 1)
@@ -15423,7 +15423,7 @@
 			(uuid "3da1a66f-d3fe-42fe-b279-1a99c70c0a6e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C20")
 					(unit 1)
@@ -15539,7 +15539,7 @@
 			(uuid "17c9a18b-1cee-4d24-8c1a-11f0f22baff1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U7")
 					(unit 1)
@@ -15617,7 +15617,7 @@
 			(uuid "87d00dff-8eea-41c4-b673-3cf6d531341c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR042")
 					(unit 1)
@@ -15695,7 +15695,7 @@
 			(uuid "78d52db3-6761-41cb-b8f1-5917ee617c9c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR020")
 					(unit 1)
@@ -15773,7 +15773,7 @@
 			(uuid "ebeef82c-52b8-4f05-8faa-24c4a258c080")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR082")
 					(unit 1)
@@ -15889,7 +15889,7 @@
 			(uuid "0c6637b6-600d-4469-b1a7-818ffdf3e8b1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U5")
 					(unit 1)
@@ -15968,7 +15968,7 @@
 			(uuid "f91f08eb-9dce-4c9f-9505-681038f79349")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR063")
 					(unit 1)
@@ -16046,7 +16046,7 @@
 			(uuid "9469488d-3355-4fd2-87d7-188de084605c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR026")
 					(unit 1)
@@ -16124,7 +16124,7 @@
 			(uuid "633c9431-90f0-4081-b36f-5e15ef0e9abe")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR053")
 					(unit 1)
@@ -16217,7 +16217,7 @@
 			(uuid "33138b22-7bf9-4f42-8221-93d5702e8435")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D10")
 					(unit 1)
@@ -16298,7 +16298,7 @@
 			(uuid "408f50b0-22f4-4ab6-8fe0-532ba7aec272")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C24")
 					(unit 1)
@@ -16376,7 +16376,7 @@
 			(uuid "1161a84a-adae-40b4-a419-9a18567a7001")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR013")
 					(unit 1)
@@ -16454,7 +16454,7 @@
 			(uuid "8e9112cf-7ef9-4ce3-aa3b-3a52e2280ed1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR094")
 					(unit 1)
@@ -16536,7 +16536,7 @@
 			(uuid "5e3b4834-4907-40ab-9a31-b91a42396b39")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C9")
 					(unit 1)
@@ -16639,7 +16639,7 @@
 			(uuid "0df23de6-46c7-49bf-b863-cde31ee34c0b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D17")
 					(unit 1)
@@ -16717,7 +16717,7 @@
 			(uuid "b32f6d5a-7ece-4c5e-9932-19e37a9cc622")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR022")
 					(unit 1)
@@ -16804,7 +16804,7 @@
 			(uuid "cb990e6d-f94f-48e7-b522-8ae8817fa979")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q8")
 					(unit 1)
@@ -16884,7 +16884,7 @@
 			(uuid "da880eb4-1deb-496b-96b0-534deae3446b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D29")
 					(unit 1)
@@ -16914,7 +16914,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 452.12 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16964,7 +16964,7 @@
 			(uuid "7196ff94-4625-40b3-b510-7b3a8954e52f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R19")
 					(unit 1)
@@ -17080,7 +17080,7 @@
 			(uuid "0c6637b6-600d-4469-b1a7-818ffdf3e8b2")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U5")
 					(unit 3)
@@ -17159,7 +17159,7 @@
 			(uuid "ff44116d-de3f-4b16-aa5f-d0914332989f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "F1")
 					(unit 1)
@@ -17238,7 +17238,7 @@
 			(uuid "d6e4f49d-0f79-4bdd-a2b6-7318a0c37ccd")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR058")
 					(unit 1)
@@ -17316,7 +17316,7 @@
 			(uuid "21797d72-4621-43b1-a2fe-cea87bcaa151")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR056")
 					(unit 1)
@@ -17394,7 +17394,7 @@
 			(uuid "4943096d-b492-4c0e-82e6-072af6304bf7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR051")
 					(unit 1)
@@ -17424,7 +17424,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 452.12 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17474,7 +17474,7 @@
 			(uuid "7151bda7-115c-4625-b448-32f9802c7dc1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R27")
 					(unit 1)
@@ -17552,7 +17552,7 @@
 			(uuid "6962896d-b2ba-4e6c-be9e-48063adaeebf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR049")
 					(unit 1)
@@ -17630,7 +17630,7 @@
 			(uuid "eeaa0846-314e-40eb-b66b-341a8e227243")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP16")
 					(unit 1)
@@ -17708,7 +17708,7 @@
 			(uuid "6784ec33-2454-4590-898e-317dcb472253")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR072")
 					(unit 1)
@@ -17795,7 +17795,7 @@
 			(uuid "3ec502fe-eed7-40f3-89ba-bb5114634acf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q12")
 					(unit 1)
@@ -17873,7 +17873,7 @@
 			(uuid "5b5cb77c-1245-433e-a4d5-694793dd78eb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR085")
 					(unit 1)
@@ -17951,7 +17951,7 @@
 			(uuid "2c52422a-c214-480f-bc8a-ead7ba55e7e9")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR070")
 					(unit 1)
@@ -18029,7 +18029,7 @@
 			(uuid "71ff1e1b-9658-4438-830a-c6bda11aa72d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR068")
 					(unit 1)
@@ -18110,7 +18110,7 @@
 			(uuid "4600e278-884b-4646-af2d-fb211e5c1160")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "F3")
 					(unit 1)
@@ -18189,7 +18189,7 @@
 			(uuid "8e9b6f63-0311-44a9-aa49-87d137363cb3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR091")
 					(unit 1)
@@ -18267,7 +18267,7 @@
 			(uuid "37537268-749f-48ce-a572-cdf1813f8ed3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR092")
 					(unit 1)
@@ -18345,7 +18345,7 @@
 			(uuid "de117d75-fc8c-4499-8df8-3d059081e31c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR044")
 					(unit 1)
@@ -18423,7 +18423,7 @@
 			(uuid "f34720ec-452c-4dea-989b-17a2c30c1192")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR078")
 					(unit 1)
@@ -18527,7 +18527,7 @@
 			(uuid "c3fba39b-d986-4897-9160-916ea9fa9bfd")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "J1")
 					(unit 1)
@@ -18605,7 +18605,7 @@
 			(uuid "3825b684-b330-493d-b4ff-d17823750c6f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR037")
 					(unit 1)
@@ -18683,7 +18683,7 @@
 			(uuid "e6338577-1946-40a1-8c30-cdb2688a118b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR029")
 					(unit 1)
@@ -18714,7 +18714,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 5V"
 			(at 236.22 274.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18765,7 +18765,7 @@
 			(uuid "d1789275-9e68-43c2-a8dc-eac9063fbff2")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D2")
 					(unit 1)
@@ -18846,7 +18846,7 @@
 			(uuid "37155517-2a18-452a-89b0-590e3f2cf122")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C22")
 					(unit 1)
@@ -18926,7 +18926,7 @@
 			(uuid "21c62f49-2d3c-4411-bc7a-7b29d824633d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R39")
 					(unit 1)
@@ -19019,7 +19019,7 @@
 			(uuid "aa6b87c0-08c0-466d-8462-4436a2a54c0f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D4")
 					(unit 1)
@@ -19097,7 +19097,7 @@
 			(uuid "0dcadb7b-eaca-436e-a154-04abba42ec59")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR066")
 					(unit 1)
@@ -19175,7 +19175,7 @@
 			(uuid "6317d1bd-59fd-4437-8f3f-a5597c072da1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR096")
 					(unit 1)
@@ -19257,7 +19257,7 @@
 			(uuid "58dd5c29-01fd-41c6-93e5-941c9a4bd5b5")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C13")
 					(unit 1)
@@ -19337,7 +19337,7 @@
 			(uuid "4445f3dd-e013-41cf-b8c4-c40e8c12ace1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R14")
 					(unit 1)
@@ -19367,7 +19367,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 532.13 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19417,7 +19417,7 @@
 			(uuid "9b4c050b-ea7d-44b5-a841-f79af3953d09")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R28")
 					(unit 1)
@@ -19495,7 +19495,7 @@
 			(uuid "bb9ac019-f339-4073-97b8-341167d0d298")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR089")
 					(unit 1)
@@ -19575,7 +19575,7 @@
 			(uuid "41b9ddab-2f43-4f87-98cd-0b2bbf4d90bf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R30")
 					(unit 1)
@@ -19668,7 +19668,7 @@
 			(uuid "4b72a423-aadd-4f0e-a298-5eadac5d1cb5")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D20")
 					(unit 1)
@@ -19698,7 +19698,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 452.12 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19748,7 +19748,7 @@
 			(uuid "09fcb895-d02b-4108-95b2-aa95a558fdc7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R23")
 					(unit 1)
@@ -19830,7 +19830,7 @@
 			(uuid "9d57d404-7fba-438d-aeb8-8976284b2793")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C10")
 					(unit 1)
@@ -19908,7 +19908,7 @@
 			(uuid "6082f1ac-aff1-47ac-8f8c-49622dee9921")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR017")
 					(unit 1)
@@ -19986,7 +19986,7 @@
 			(uuid "3c5b66d1-e1f8-4bb8-95a8-3f39149b06f0")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR011")
 					(unit 1)
@@ -20064,7 +20064,7 @@
 			(uuid "51247671-4229-4a65-b0d6-a39746b58433")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR035")
 					(unit 1)
@@ -20144,7 +20144,7 @@
 			(uuid "2de6b118-b4d3-4e45-a724-b35c04a68685")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R41")
 					(unit 1)
@@ -20232,7 +20232,7 @@
 			(uuid "5a5a8990-ec37-4bde-822b-f3ceffd06b44")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U9")
 					(unit 1)
@@ -20310,7 +20310,7 @@
 			(uuid "207563af-3010-4f96-8038-cc40f6163bbf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR039")
 					(unit 1)
@@ -20427,7 +20427,7 @@
 			(uuid "17c9a18b-1cee-4d24-8c1a-11f0f22baff4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U7")
 					(unit 7)
@@ -20505,7 +20505,7 @@
 			(uuid "8a12e1c1-539b-4b26-b7d7-0ba5055d5229")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR095")
 					(unit 1)
@@ -20583,7 +20583,7 @@
 			(uuid "ead12be9-415c-40ce-a3e5-14382e8b2ac7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR028")
 					(unit 1)
@@ -20676,7 +20676,7 @@
 			(uuid "fa901665-5a82-417d-8c5f-70119d815e1d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D16")
 					(unit 1)
@@ -20754,7 +20754,7 @@
 			(uuid "a63555e3-6139-4a69-8681-e85e19a9efbb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR088")
 					(unit 1)
@@ -20852,7 +20852,7 @@
 			(uuid "2a1f72fc-c18e-4872-b6ae-eeeee900b343")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U8")
 					(unit 1)
@@ -20940,7 +20940,7 @@
 			(uuid "41f1ac21-1810-4a9b-a3bc-4b0475b6bb24")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q11")
 					(unit 1)
@@ -21033,7 +21033,7 @@
 			(uuid "b0826bc7-c54a-4a73-93bb-c08fd5d271f2")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D8")
 					(unit 1)
@@ -21133,7 +21133,7 @@
 			(uuid "cf0f6217-0621-40ec-a8fd-deacfc779a61")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "K5")
 					(unit 1)
@@ -21211,7 +21211,7 @@
 			(uuid "abd8519e-f0a5-4536-9b7d-353f7fc6f45d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR025")
 					(unit 1)
@@ -21289,7 +21289,7 @@
 			(uuid "34d04e50-e131-497a-a0ef-ee939010edd3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR047")
 					(unit 1)
@@ -21405,7 +21405,7 @@
 			(uuid "a6db61c7-1a48-4470-b818-eca129f12b8b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U6")
 					(unit 4)
@@ -21486,7 +21486,7 @@
 			(uuid "bafcb0d6-2581-4edc-8809-e97912637ae6")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R29")
 					(unit 1)
@@ -21564,7 +21564,7 @@
 			(uuid "b192ae02-22a8-4322-82ac-337b9ed8f64b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR059")
 					(unit 1)
@@ -21649,7 +21649,7 @@
 			(uuid "7ef51ac1-1b01-4ea7-9cd5-ca0d76157590")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "SW5")
 					(unit 1)
@@ -21731,7 +21731,7 @@
 			(uuid "f1139943-6841-4db1-9359-8230b3180b5b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C26")
 					(unit 1)
@@ -21809,7 +21809,7 @@
 			(uuid "0ed6adb5-5bde-47e2-a6e4-b503a4be316a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR014")
 					(unit 1)
@@ -21925,7 +21925,7 @@
 			(uuid "bc6ac866-1836-47d3-9e93-db3ee93f7f3d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U4")
 					(unit 4)
@@ -22007,7 +22007,7 @@
 			(uuid "5ccaa8a0-d810-4096-9bc9-5dea82d89782")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R34")
 					(unit 1)
@@ -22037,7 +22037,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 532.13 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22087,7 +22087,7 @@
 			(uuid "46d47960-5110-42fe-8f44-d0d87b020105")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R21")
 					(unit 1)
@@ -22203,7 +22203,7 @@
 			(uuid "17c9a18b-1cee-4d24-8c1a-11f0f22baff3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U7")
 					(unit 3)
@@ -22282,7 +22282,7 @@
 			(uuid "dac9d2e5-b25a-4a20-98d6-94bd8f200cbc")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR075")
 					(unit 1)
@@ -22360,7 +22360,7 @@
 			(uuid "d0f9eaea-3397-41d1-bdb8-f634d2e95041")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR098")
 					(unit 1)
@@ -22441,7 +22441,7 @@
 			(uuid "df32b58c-8758-44a6-af3b-12cc99aa1616")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C17")
 					(unit 1)
@@ -22533,7 +22533,7 @@
 			(uuid "6d215945-c04a-4c19-8060-324a2246890d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D15")
 					(unit 1)
@@ -22614,7 +22614,7 @@
 			(uuid "b54a9d75-f065-4e26-bf0e-38325138c46b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C2")
 					(unit 1)
@@ -22692,7 +22692,7 @@
 			(uuid "e6632169-26ba-4ab8-820a-41df66039c19")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR073")
 					(unit 1)
@@ -22771,7 +22771,7 @@
 			(uuid "2fc6f411-0e88-4bae-8079-a4a8ac33dff0")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "H3")
 					(unit 1)
@@ -22889,7 +22889,7 @@
 			(uuid "bc6ac866-1836-47d3-9e93-db3ee93f7f3e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U4")
 					(unit 5)
@@ -22971,7 +22971,7 @@
 			(uuid "2689e9fd-16db-4e5b-9998-7a52371679bc")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C25")
 					(unit 1)
@@ -23053,7 +23053,7 @@
 			(uuid "32d5ed44-b27e-43db-9e42-b37d67b7556a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R32")
 					(unit 1)
@@ -23083,7 +23083,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 532.13 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23133,7 +23133,7 @@
 			(uuid "4525983e-0295-41cf-a3be-b1162d3266c8")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R22")
 					(unit 1)
@@ -23218,7 +23218,7 @@
 			(uuid "59816926-9184-411e-ad2f-72fad77e8b86")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U1")
 					(unit 1)
@@ -23299,7 +23299,7 @@
 			(uuid "abe5c5cc-4e30-4cb2-9df9-15ad1e60f04c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C3")
 					(unit 1)
@@ -23399,7 +23399,7 @@
 			(uuid "2a1f72fc-c18e-4872-b6ae-eeeee900b345")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U3")
 					(unit 3)
@@ -23476,7 +23476,7 @@
 			(uuid "3d5c7eb6-ddb9-4787-8fdc-3547db715872")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP23")
 					(unit 1)
@@ -23506,7 +23506,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "1k"
 			(at 532.13 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23556,7 +23556,7 @@
 			(uuid "ea2afc96-7c8b-44ad-a3e4-e11133253625")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R15")
 					(unit 1)
@@ -23637,7 +23637,7 @@
 			(uuid "ae0ffd52-8bba-46c5-ae58-7cd8603466a5")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C5")
 					(unit 1)
@@ -23740,7 +23740,7 @@
 			(uuid "4365e879-da9a-4d80-bc96-4d9e80d1f5e4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D18")
 					(unit 1)
@@ -23819,7 +23819,7 @@
 			(uuid "5d263199-1db6-44bc-8c8b-5222e6603084")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R12")
 					(unit 1)
@@ -23908,7 +23908,7 @@
 			(uuid "13f0e87b-4bf7-4b25-88f7-84964809aa9d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q5")
 					(unit 1)
@@ -23938,7 +23938,7 @@
 				)
 			)
 		)
-		(property "Value" "56"
+		(property "Value" "1k"
 			(at 452.12 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23988,7 +23988,7 @@
 			(uuid "0ecccd88-cbe4-41c9-b4c5-083a9bd7fa92")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R18")
 					(unit 1)
@@ -24066,7 +24066,7 @@
 			(uuid "ff80ecb6-81f1-4059-b0c2-4c341731b131")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR050")
 					(unit 1)
@@ -24144,7 +24144,7 @@
 			(uuid "c06b7ae2-ccd2-443b-9ca4-e6f85dca1e48")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR052")
 					(unit 1)
@@ -24222,7 +24222,7 @@
 			(uuid "f5f69811-c3bc-4ebf-b3ab-a16c28342d0e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR027")
 					(unit 1)
@@ -24320,7 +24320,7 @@
 			(uuid "52f58500-1c29-46ba-9b9a-f51681b5ce73")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U10")
 					(unit 2)
@@ -24401,7 +24401,7 @@
 			(uuid "d3c1a6b9-125f-44af-b12a-f114af71d5b1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C12")
 					(unit 1)
@@ -24479,7 +24479,7 @@
 			(uuid "95be7d20-dcdc-4094-9774-a52d9a078727")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR031")
 					(unit 1)
@@ -24572,7 +24572,7 @@
 			(uuid "8777668a-4499-4b52-bf77-2b549243ce96")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D7")
 					(unit 1)
@@ -24650,7 +24650,7 @@
 			(uuid "9d6d5d93-d202-486f-a899-587ddefa4887")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR074")
 					(unit 1)
@@ -24768,7 +24768,7 @@
 			(uuid "a6db61c7-1a48-4470-b818-eca129f12b8c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U6")
 					(unit 5)
@@ -24847,7 +24847,7 @@
 			(uuid "da8c6e07-5f8f-42ab-9ccf-34dbb4ed3326")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR079")
 					(unit 1)
@@ -24929,7 +24929,7 @@
 			(uuid "1af399a5-eef7-49c5-8b37-1209cf670312")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R36")
 					(unit 1)
@@ -25008,7 +25008,7 @@
 			(uuid "f0a13157-5f78-415f-934b-1e57ecfe0d43")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R10")
 					(unit 1)
@@ -25087,7 +25087,7 @@
 			(uuid "cc953ba7-6b9b-4729-b805-52958e8abce8")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R8")
 					(unit 1)
@@ -25169,7 +25169,7 @@
 			(uuid "77ff4614-f4d4-4062-a1f8-df865eb2c400")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D25")
 					(unit 1)
@@ -25248,7 +25248,7 @@
 			(uuid "a698a085-8e89-42bd-8c98-d5338f0bfc60")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D30")
 					(unit 1)
@@ -25341,7 +25341,7 @@
 			(uuid "a8d70c73-3195-449c-9fb2-49c0c148cc74")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D5")
 					(unit 1)
@@ -25429,7 +25429,7 @@
 			(uuid "702b4935-e7fc-4d20-a471-cb6634c33e5c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q1")
 					(unit 1)
@@ -25508,7 +25508,7 @@
 			(uuid "03d9ff1c-3a47-40f5-ab26-81760c26e2a9")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R5")
 					(unit 1)
@@ -25606,7 +25606,7 @@
 			(uuid "2a1f72fc-c18e-4872-b6ae-eeeee900b344")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U8")
 					(unit 2)
@@ -25686,7 +25686,7 @@
 			(uuid "c6c0ff70-780a-4ffe-9ddd-03731143feeb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D11")
 					(unit 1)
@@ -25765,7 +25765,7 @@
 			(uuid "d0dd4f28-21b4-4bec-8c88-849da9a88733")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R9")
 					(unit 1)
@@ -25844,7 +25844,7 @@
 			(uuid "70efb93d-ea27-4471-9745-94ce6900e515")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR083")
 					(unit 1)
@@ -25922,7 +25922,7 @@
 			(uuid "6a31c459-3381-4c02-9ff6-e0ffe42772b2")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR018")
 					(unit 1)
@@ -26001,7 +26001,7 @@
 			(uuid "b7822486-8d9f-413d-bb51-fb4bbc9da345")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR076")
 					(unit 1)
@@ -26094,7 +26094,7 @@
 			(uuid "ceb9c0a0-e4f3-44ed-8fd4-c958a99480c7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D12")
 					(unit 1)
@@ -26172,7 +26172,7 @@
 			(uuid "4e04cdaf-6a55-405e-9f0d-77089a50f06a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR032")
 					(unit 1)
@@ -26249,7 +26249,7 @@
 			(uuid "726e5fe7-a6a5-42f5-9ea9-6b2e16271a10")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP20")
 					(unit 1)
@@ -26327,7 +26327,7 @@
 			(uuid "8fd5305b-76f3-4144-8ab7-236db8b21700")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR043")
 					(unit 1)
@@ -26407,7 +26407,7 @@
 			(uuid "d4004cce-646f-4bd0-981a-666bbef339a2")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R31")
 					(unit 1)
@@ -26486,7 +26486,7 @@
 			(uuid "40142d72-ee3d-4ff4-9cee-4f8281511f0b")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R13")
 					(unit 1)
@@ -26575,7 +26575,7 @@
 			(uuid "9272168c-0634-4def-a054-0e3486d0884e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q6")
 					(unit 1)
@@ -26653,7 +26653,7 @@
 			(uuid "cbcccece-19e4-4182-ac4a-51f3e35da17a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR065")
 					(unit 1)
@@ -26731,7 +26731,7 @@
 			(uuid "41804652-61bc-48db-bcf7-2f561f2cb2bb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR07")
 					(unit 1)
@@ -26811,7 +26811,7 @@
 			(uuid "cd4ceb03-aef6-4489-a000-6ac25acade05")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R16")
 					(unit 1)
@@ -26891,7 +26891,7 @@
 			(uuid "e2682798-1203-477d-8d7f-3dc1418a7f79")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D21")
 					(unit 1)
@@ -27008,7 +27008,7 @@
 			(uuid "a6db61c7-1a48-4470-b818-eca129f12b8d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U6")
 					(unit 1)
@@ -27086,7 +27086,7 @@
 			(uuid "707e4b51-1f8a-4327-85f3-e4fa83455220")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR06")
 					(unit 1)
@@ -27164,7 +27164,7 @@
 			(uuid "23ea0b29-7aa0-4e01-874d-05e9100fa4a5")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR045")
 					(unit 1)
@@ -27249,7 +27249,7 @@
 			(uuid "d643920a-ca15-44cf-bb81-ec7a72e62cbf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "SW4")
 					(unit 1)
@@ -27330,7 +27330,7 @@
 			(uuid "3519805a-02b2-4e20-a016-cdceb43b5a7c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C18")
 					(unit 1)
@@ -27423,7 +27423,7 @@
 			(uuid "170b8396-8770-49bd-a7a9-83e2af7af290")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D19")
 					(unit 1)
@@ -27515,7 +27515,7 @@
 			(uuid "4dc69964-25f6-422d-bf6a-e9829b276230")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "J4")
 					(unit 1)
@@ -27593,7 +27593,7 @@
 			(uuid "4938b29e-3712-489d-844a-9dd347a7b556")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR099")
 					(unit 1)
@@ -27673,7 +27673,7 @@
 			(uuid "44591aac-417a-4532-827a-38b0181df886")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D14")
 					(unit 1)
@@ -27751,7 +27751,7 @@
 			(uuid "5763fba7-0e3a-45eb-ab9d-ac3ff7f1f523")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR040")
 					(unit 1)
@@ -27831,7 +27831,7 @@
 			(uuid "86a31648-4f14-491b-9953-dac83aa3e010")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR08")
 					(unit 1)
@@ -27911,7 +27911,7 @@
 			(uuid "b8d51c38-4e91-4b50-9d0d-a85164750c93")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R40")
 					(unit 1)
@@ -27989,7 +27989,7 @@
 			(uuid "44f1c61f-ca51-4e6c-855f-839ae438139f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP19")
 					(unit 1)
@@ -28070,7 +28070,7 @@
 			(uuid "4b36d1b7-d99b-4911-899c-413764de84ac")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C4")
 					(unit 1)
@@ -28147,7 +28147,7 @@
 			(uuid "61a96991-bd59-4fe9-ba02-0b87638d812e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP22")
 					(unit 1)
@@ -28225,7 +28225,7 @@
 			(uuid "7d7044ce-566a-40e9-bb47-8dcb0935c9d6")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR069")
 					(unit 1)
@@ -28303,7 +28303,7 @@
 			(uuid "2f2e9f8c-dc83-4ded-bb9f-e872cc79a6ed")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR077")
 					(unit 1)
@@ -28384,7 +28384,7 @@
 			(uuid "4c849a77-d5f5-45ec-ae05-a14978149bb4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C21")
 					(unit 1)
@@ -28500,7 +28500,7 @@
 			(uuid "0c6637b6-600d-4469-b1a7-818ffdf3e8b3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U5")
 					(unit 4)
@@ -28579,7 +28579,7 @@
 			(uuid "cb7dfec8-f14a-4924-9be3-689aee53c21a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R7")
 					(unit 1)
@@ -28661,7 +28661,7 @@
 			(uuid "7400026e-cec7-4766-a926-bc4952802766")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D24")
 					(unit 1)
@@ -28739,7 +28739,7 @@
 			(uuid "66e03585-0cde-43ff-a1b6-6da4ab19a925")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR021")
 					(unit 1)
@@ -28817,7 +28817,7 @@
 			(uuid "def447c0-66a8-4a19-bf19-4b3b2f2cde5c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR081")
 					(unit 1)
@@ -28953,7 +28953,7 @@
 			(uuid "d6494da5-6bb6-4040-a569-5ac05113105c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U12")
 					(unit 1)
@@ -29032,7 +29032,7 @@
 			(uuid "77302939-d7fc-46a6-b5a8-c0ecd2fcc19c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "H2")
 					(unit 1)
@@ -29114,7 +29114,7 @@
 			(uuid "a019c4d7-ee1d-49c0-99ce-02a329388f16")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R1")
 					(unit 1)
@@ -29202,7 +29202,7 @@
 			(uuid "5b6aee25-2087-4c1c-8c9d-2824bc065484")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q2")
 					(unit 1)
@@ -29280,7 +29280,7 @@
 			(uuid "c7235997-a681-49fa-bfae-e8600123e705")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR084")
 					(unit 1)
@@ -29358,7 +29358,7 @@
 			(uuid "1d83cad8-4937-4448-b574-9f95ab9ccc43")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR0203")
 					(unit 1)
@@ -29437,7 +29437,7 @@
 			(uuid "c2e8018e-14b1-48f7-a66b-bf2ff4e9941c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR067")
 					(unit 1)
@@ -29535,7 +29535,7 @@
 			(uuid "bd734c70-79c7-461e-8c83-adfc1623ef5c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U3")
 					(unit 2)
@@ -29613,7 +29613,7 @@
 			(uuid "dbed9129-4dc6-4c57-9e10-79afe4e49f10")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR060")
 					(unit 1)
@@ -29691,7 +29691,7 @@
 			(uuid "88d575b7-9ce3-44b4-8d66-1a32ea3dbfa9")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR033")
 					(unit 1)
@@ -29769,7 +29769,7 @@
 			(uuid "720a80d8-b824-4d75-ad3e-e39600cbfb1f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR02")
 					(unit 1)
@@ -29885,7 +29885,7 @@
 			(uuid "bc6ac866-1836-47d3-9e93-db3ee93f7f3f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U4")
 					(unit 2)
@@ -29915,7 +29915,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "1k"
 			(at 532.13 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29965,7 +29965,7 @@
 			(uuid "51555c28-acf1-4da2-8216-d63fccc5cef1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R17")
 					(unit 1)
@@ -30042,7 +30042,7 @@
 			(uuid "8e21c775-641c-4781-9573-e8ba845ad404")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP18")
 					(unit 1)
@@ -30120,7 +30120,7 @@
 			(uuid "37258513-984a-4dc8-b779-59b0b8225f0c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR024")
 					(unit 1)
@@ -30199,7 +30199,7 @@
 			(uuid "f7025c4b-9ed6-423f-b770-7e3bf9eee80f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D28")
 					(unit 1)
@@ -30281,7 +30281,7 @@
 			(uuid "607df083-56eb-434c-9437-9dd8818fb54c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R37")
 					(unit 1)
@@ -30359,7 +30359,7 @@
 			(uuid "aa1d9649-0c74-482f-a0a9-d05bcb727f6c")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR023")
 					(unit 1)
@@ -30445,7 +30445,7 @@
 			(uuid "da8d4cb1-6fa0-4a5a-8f6a-4b61295be8f4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "J5")
 					(unit 1)
@@ -30525,7 +30525,7 @@
 			(uuid "e48dabf7-28a0-4081-a9d5-f39ebb10a10f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D1")
 					(unit 1)
@@ -30603,7 +30603,7 @@
 			(uuid "c7d56c5f-40b7-43d8-a21b-05b0de86ce44")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR061")
 					(unit 1)
@@ -30683,7 +30683,7 @@
 			(uuid "5d699138-0e17-480c-ad07-440bd5ebd0c3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R33")
 					(unit 1)
@@ -30764,7 +30764,7 @@
 			(uuid "8a29cef5-41bc-4fa2-ad50-89875a49bc60")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C6")
 					(unit 1)
@@ -30867,7 +30867,7 @@
 			(uuid "b5fea251-6651-402a-b070-1fb17ead8816")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D9")
 					(unit 1)
@@ -30967,7 +30967,7 @@
 			(uuid "453eb375-5331-4b19-a8b2-e89ae365c3e4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "K4")
 					(unit 1)
@@ -31054,7 +31054,7 @@
 			(uuid "3a429eab-0ba1-4ed4-b0e0-b96a1093a594")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "Q9")
 					(unit 1)
@@ -31132,7 +31132,7 @@
 			(uuid "d430f6e0-c0a6-401b-8c0e-d70731c716dd")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR038")
 					(unit 1)
@@ -31213,7 +31213,7 @@
 			(uuid "406b4344-95c9-4f85-88ef-84513977b080")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C11")
 					(unit 1)
@@ -31294,7 +31294,7 @@
 			(uuid "b6f55d34-6e7d-4b8f-b1f3-79ec3a46fe31")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C15")
 					(unit 1)
@@ -31371,7 +31371,7 @@
 			(uuid "f46520e0-f138-45c2-bbad-58cba09a60de")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR086")
 					(unit 1)
@@ -31450,7 +31450,7 @@
 			(uuid "df56489e-3ce3-4d38-98fa-3698926cd701")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR030")
 					(unit 1)
@@ -31566,7 +31566,7 @@
 			(uuid "0c6637b6-600d-4469-b1a7-818ffdf3e8b4")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U5")
 					(unit 2)
@@ -31644,7 +31644,7 @@
 			(uuid "9e062fe3-55b6-450b-8e74-a58e6621115a")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR0204")
 					(unit 1)
@@ -31723,7 +31723,7 @@
 			(uuid "aa8b6ef1-9af9-4f35-af8e-fe9b010c2521")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR019")
 					(unit 1)
@@ -31801,7 +31801,7 @@
 			(uuid "369edb2d-798c-4284-b7f9-dfd0323186d3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR05")
 					(unit 1)
@@ -31899,7 +31899,7 @@
 			(uuid "52f58500-1c29-46ba-9b9a-f51681b5ce74")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U10")
 					(unit 1)
@@ -31981,7 +31981,7 @@
 			(uuid "d00b4130-c077-478b-9cc4-4625e2a08bad")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R3")
 					(unit 1)
@@ -32059,7 +32059,7 @@
 			(uuid "77969f06-1286-46c6-9bc9-b3da2dcf53aa")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR071")
 					(unit 1)
@@ -32138,7 +32138,7 @@
 			(uuid "769d71cd-9060-463c-9ca4-ae354ff614fe")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR010")
 					(unit 1)
@@ -32216,7 +32216,7 @@
 			(uuid "2933f137-bdfd-4d7e-856a-1c6dea99d176")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR012")
 					(unit 1)
@@ -32297,7 +32297,7 @@
 			(uuid "b3c59796-d906-4c07-a294-3f55011798cf")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D22")
 					(unit 1)
@@ -32375,7 +32375,7 @@
 			(uuid "66d04e34-98c2-4984-a6e5-065a74eb7e63")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR087")
 					(unit 1)
@@ -32475,7 +32475,7 @@
 			(uuid "8224f213-9370-4eea-ae97-c2bf485280a0")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "K3")
 					(unit 1)
@@ -32553,7 +32553,7 @@
 			(uuid "ef7f77b6-bcb0-4d5d-b08f-58ed9b4e2aea")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR097")
 					(unit 1)
@@ -32669,7 +32669,7 @@
 			(uuid "bc6ac866-1836-47d3-9e93-db3ee93f7f40")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U4")
 					(unit 1)
@@ -32751,7 +32751,7 @@
 			(uuid "28607997-955f-4dc7-bd88-a9167c4b48b3")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R2")
 					(unit 1)
@@ -32829,7 +32829,7 @@
 			(uuid "53069a29-bbdc-40c5-90d8-41f1603b9d13")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR015")
 					(unit 1)
@@ -32906,7 +32906,7 @@
 			(uuid "95f9c466-f12b-4777-9c34-ab87fd760e13")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR057")
 					(unit 1)
@@ -33006,7 +33006,7 @@
 			(uuid "52f58500-1c29-46ba-9b9a-f51681b5ce75")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U10")
 					(unit 3)
@@ -33083,7 +33083,7 @@
 			(uuid "ab97f19f-47b2-4196-a645-60e13af98174")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR080")
 					(unit 1)
@@ -33199,7 +33199,7 @@
 			(uuid "bc6ac866-1836-47d3-9e93-db3ee93f7f41")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U4")
 					(unit 3)
@@ -33277,7 +33277,7 @@
 			(uuid "dc6d8bd3-dab7-4c7b-b531-9bba0e30f9b8")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR062")
 					(unit 1)
@@ -33357,7 +33357,7 @@
 			(uuid "f78dcf4f-9a77-4c41-a5ba-142e9b653201")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D3")
 					(unit 1)
@@ -33435,7 +33435,7 @@
 			(uuid "6f3ebad6-eff9-4947-8e88-c864d2e1c44f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR090")
 					(unit 1)
@@ -33513,7 +33513,7 @@
 			(uuid "563deb57-065f-4381-85b6-1f5802fd90aa")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR04")
 					(unit 1)
@@ -33591,7 +33591,7 @@
 			(uuid "a9ccce1f-0f3f-4a6a-965f-b9e6c7907003")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR016")
 					(unit 1)
@@ -33689,7 +33689,7 @@
 			(uuid "bd734c70-79c7-461e-8c83-adfc1623ef5d")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U3")
 					(unit 1)
@@ -33789,7 +33789,7 @@
 			(uuid "265946fd-014b-4dce-8a39-3b9e468b2afb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U2")
 					(unit 1)
@@ -33872,7 +33872,7 @@
 			(uuid "3154b81a-aede-404a-a967-0f6841c93de1")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "SW3")
 					(unit 1)
@@ -33972,7 +33972,7 @@
 			(uuid "e988d616-ff7c-4eaa-8e6c-53dad9aeffbd")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "K1")
 					(unit 1)
@@ -34050,7 +34050,7 @@
 			(uuid "02f01157-f245-47b2-984d-7acac8848d87")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR055")
 					(unit 1)
@@ -34128,7 +34128,7 @@
 			(uuid "b72f690b-9a69-4996-9812-b14f7c928d3e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR093")
 					(unit 1)
@@ -34228,7 +34228,7 @@
 			(uuid "bd734c70-79c7-461e-8c83-adfc1623ef5e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U8")
 					(unit 3)
@@ -34307,7 +34307,7 @@
 			(uuid "12fe6277-3953-4e50-b888-eac65f13d59f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R11")
 					(unit 1)
@@ -34386,7 +34386,7 @@
 			(uuid "a04db020-6894-4e0b-8427-fcd04b9871ee")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "TP21")
 					(unit 1)
@@ -34464,7 +34464,7 @@
 			(uuid "2d7fbe1c-4a34-4b7d-90b6-9baf6045b620")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR054")
 					(unit 1)
@@ -34581,7 +34581,7 @@
 			(uuid "a6db61c7-1a48-4470-b818-eca129f12b8e")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "U6")
 					(unit 2)
@@ -34662,7 +34662,7 @@
 			(uuid "ea4c3003-c490-4ae3-80d1-477b3afc6b50")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "F2")
 					(unit 1)
@@ -34755,7 +34755,7 @@
 			(uuid "06b45ac7-3488-4512-b25b-36d3fa847524")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D6")
 					(unit 1)
@@ -34834,7 +34834,7 @@
 			(uuid "6506450a-1349-4836-8b35-5f3beb085147")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR09")
 					(unit 1)
@@ -34913,7 +34913,7 @@
 			(uuid "8218412d-b220-494e-99a2-ffc1487bfc5f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "R25")
 					(unit 1)
@@ -34944,7 +34944,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 5V"
 			(at 195.58 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34995,7 +34995,7 @@
 			(uuid "9006a93f-f282-4a3b-99af-0d9dd04df9c7")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D23")
 					(unit 1)
@@ -35074,7 +35074,7 @@
 			(uuid "aca46397-1796-4d3d-90f5-7cad6deeeab9")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "H4")
 					(unit 1)
@@ -35152,7 +35152,7 @@
 			(uuid "e5a461ae-ee1f-484f-9e27-06d058e14050")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "#PWR034")
 					(unit 1)
@@ -35183,7 +35183,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ17A"
+		(property "Value" "TVS 5V"
 			(at 238.76 234.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35234,7 +35234,7 @@
 			(uuid "0b056d79-5043-4e3a-b127-c9c6e545f3cb")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D27")
 					(unit 1)
@@ -35316,7 +35316,7 @@
 			(uuid "47517788-6da7-49fc-9b60-b1dd92b67a95")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C7")
 					(unit 1)
@@ -35397,7 +35397,7 @@
 			(uuid "718bb299-76a4-4775-bb04-5416eba21032")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "C23")
 					(unit 1)
@@ -35479,7 +35479,7 @@
 			(uuid "e622a4e5-8ade-4fdb-8cc0-241c89bfb78f")
 		)
 		(instances
-			(project "SDCReset_2.0"
+			(project "SDCReset_EM-X"
 				(path "/e7d7fa8f-9f95-481a-ad81-8c6651d5b14d"
 					(reference "D26")
 					(unit 1)
